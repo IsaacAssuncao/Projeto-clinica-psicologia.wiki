@@ -19,9 +19,6 @@ Welcome to the Projeto-clinica-psicologia wiki!
 [Transcrição entrevista Renata Leite.txt](https://github.com/user-attachments/files/22873918/Transcricao.entrevista.Renata.Leite.txt)
 
 
-[Transcrição entrevista Malu.txt](https://github.com/user-attachments/files/22873920/Transcricao.entrevista.Malu.txt)
-
-
 [Síntese de requisitos forma .txt](https://github.com/user-attachments/files/22873922/Sintese.de.requisitos.forma.txt)
 
 
