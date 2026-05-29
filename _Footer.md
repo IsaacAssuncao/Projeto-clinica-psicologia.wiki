@@ -1,9 +1,9 @@
 Diagrama de caso de uso:
 
-<img width="759" height="495" alt="Captura de tela 2025-10-28 175500" 
+<img width="759" height="495" alt="Captura de tela 2025-10-28 175500" src="https://github.com/user-attachments/assets/9767bebc-27a5-4b4a-8862-666fc3529aaa" />
 
 Interface do sistema:
-src="https://github.com/user-attachments/assets/9767bebc-27a5-4b4a-8862-666fc3529aaa" />
+
 
 ![WhatsApp Image 2025-10-30 at 15 57 58](https://github.com/user-attachments/assets/69dea565-da79-47ee-857e-3c4f92d91ea8)
 
